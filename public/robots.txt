@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+Allow: /products
+Allow: /category/
+Allow: /about
+Allow: /warranty-policy
+Allow: /contact
+Allow: /llms.txt
+
+Disallow: /admin
+Disallow: /checkout
+Disallow: /cart
+Disallow: /enquiry-cart
+Disallow: /account
+Disallow: /orders/
+Disallow: /track-order
+Disallow: /track-enquiry
+Disallow: /track-repair
+Disallow: /repair-service/confirmation
+Disallow: /webhooks/
+Disallow: /login
+Disallow: /register
+Disallow: /profile
+
+Sitemap: /sitemap.xml
